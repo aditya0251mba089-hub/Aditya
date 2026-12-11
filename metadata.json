@@ -1,0 +1,6 @@
+{
+  "name": "StrataML",
+  "description": "AI-enabled dataset profiler and machine learning algorithm recommendation workbench powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
